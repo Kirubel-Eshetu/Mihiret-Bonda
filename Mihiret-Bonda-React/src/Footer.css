@@ -1,6 +1,6 @@
 footer {
-  color: white;
-  background-color: #046381;
+  color: var(--text-header);
+  background-color: var(--bg-header);
   padding: 25px 0;
   text-align: center;
   font-size: 1.5rem;
@@ -16,14 +16,14 @@ footer {
 
 @keyframes backgroundPulse {
   0% {
-    background-color: #000000;
+    background-color: var(--bg-header);
   }
 
   50% {
-    background-color: #034150;
+    background-color: var(--bg-secondary);
   }
 
   100% {
-    background-color: #046381;
+    background-color: var(--bg-header);
   }
 }

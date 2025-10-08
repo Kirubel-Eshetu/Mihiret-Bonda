@@ -8,7 +8,7 @@ ul li {
 }
 
 #product_service {
-    background-color: #c8f2ff;
+    background-color: var(--bg-secondary);
     margin: 30px -40px;
     padding: 20px 40px;
     position: relative;

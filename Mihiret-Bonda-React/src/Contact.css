@@ -7,7 +7,7 @@
 }
 
 #contact a {
-    color: #046381;
+    color: var(--bg-header);
     text-decoration: none;
     font-weight: bold;
 }

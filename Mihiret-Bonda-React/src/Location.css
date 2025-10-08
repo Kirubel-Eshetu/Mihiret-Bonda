@@ -2,7 +2,7 @@
     text-align: center;
     margin: 20px -40px;
     padding: 0px 25px 40px 25px;
-    background-color: #c8f2ff;
+    background-color: var(--bg-secondary);
     position: relative;
     overflow: hidden;
     z-index: 1;
@@ -32,7 +32,7 @@
 }
 
 #location h3 a {
-    color: #046381;
+    color: var(--bg-header);
     font-weight: bold;
     text-decoration: none;
 }
@@ -47,9 +47,9 @@
     height: 0;
     overflow: hidden;
     max-width: 100%;
-    background-color: #e0e0e0;
+    background-color: var(--border-color);
     border-radius: 8px;
-    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    box-shadow: var(--shadow);
     margin: 0px auto;
 }
 

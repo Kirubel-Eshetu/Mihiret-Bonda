@@ -1,9 +1,11 @@
 import React, { useState, useEffect, useRef } from "react";
 import "./Header.css";
+import { useTheme } from "./ThemeContext";
 
 const Header = () => {
   const [isMenuActive, setIsMenuActive] = useState(false);
   const dropdownRef = useRef(null);
+  const {isDarkMode, toggleTheme} = useTheme();
 
   const toggleMobileMenu = () => {
     setIsMenuActive(!isMenuActive);
@@ -36,6 +38,18 @@ const Header = () => {
           <a href="#product_service">Products & Services</a>
           <a href="#contact">Contact</a>
           <a href="#location">Location</a>
+          <button 
+            className="theme-toggle" 
+            onClick={toggleTheme}
+            title={isDarkMode ? "Switch to light mode" : "Switch to dark mode"}
+            aria-label={isDarkMode ? "Switch to light mode" : "Switch to dark mode"}
+          >
+            {isDarkMode ? (
+              <span className="sun-icon">☀️</span>
+            ) : (
+              <span className="moon-icon">🌙</span>
+            )}
+          </button>
         </div>
 
         <i

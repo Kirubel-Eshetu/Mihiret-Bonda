@@ -2,8 +2,10 @@ main {
     max-width: 1200px;
     max-width: 90%;
     margin: 30px auto;
-    box-shadow: 0 0 50px rgba(4, 99, 129, 0.5);
+    box-shadow: var(--shadow);
     padding: 20px 20px 0px 25px;
+    background-color: var(--bg-primary);
+    color: var(--text-primary);
 }
 
 main h2 {
