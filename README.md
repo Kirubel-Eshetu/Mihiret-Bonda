@@ -9,7 +9,7 @@
 
 🖼️ Down here you may find the landing page of the website :)
   
-  <img src = "https://github.com/Kirubel-Eshetu/media-repo/blob/main/Mihiret-Bonda.png" alt="Mihiret Bonda Landing Page" />
+  <img src = "https://github.com/Kirubel-Eshetu/Mihiret-Bonda/blob/main/Mihiret-Bonda.png" alt="Mihiret Bonda Landing Page" />
 
 ## Phase 2
 🔜 Coming Soon... (Don't know when soon is exactly 😁)
