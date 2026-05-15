@@ -9,15 +9,13 @@
 }
 
 .ceopictureteam,
-.csopicture,
-.ctopicture {
+.csopicture {
     display: flex;
     justify-content: center;
 }
 
 .ceopictureteam img,
-.csopicture img,
-.ctopicture img {
+.csopicture img {
     max-width: 100%;
     height: auto;
     width: 250px;
@@ -30,16 +28,14 @@
 }
 
 .ceopictureteam img:hover,
-.csopicture img:hover,
-.ctopicture img:hover {
+.csopicture img:hover {
     transform: rotate(-5deg) scale(1.15);
     box-shadow: var(--shadow);
     filter: grayscale(25%);
 }
 
 .ceopictureteam figcaption,
-.csopicture figcaption,
-.ctopicture figcaption {
+.csopicture figcaption {
     text-align: center;
     margin-top: 30px;
     font-size: 1.0rem;
@@ -68,15 +64,13 @@
     }
 
     .ceopictureteam img,
-    .csopicture img,
-    .ctopicture img {
+    .csopicture img {
         width: 200px;
         height: 200px;
     }
 
     .ceopictureteam img:hover,
-    .csopicture img:hover,
-    .ctopicture img:hover {
+    .csopicture img:hover {
         transform: rotate(-5deg) scale(1.1);
     }
 
@@ -88,15 +82,13 @@
 
 @media (min-width: 601px) and (max-width: 992px) {
     .ceopictureteam img,
-    .csopicture img,
-    .ctopicture img {
+    .csopicture img {
         width: 300px;
         height: auto;
     }
 
     .ceopictureteam figcaption,
-    .csopicture figcaption,
-    .ctopicture figcaption {
+    .csopicture figcaption {
         font-size: 0.75rem;
     }
 }

@@ -26,16 +26,6 @@ const Team = () => {
                                 </figcaption>
                             </figure>
                         </div>
-
-                        <div className="ctopicture">
-                            <figure>
-                                <img src="Kirubel_CTO_team.jpg" alt="Kirubel Eshetu" />
-                                <figcaption><strong><i>Kirubel Eshetu</i></strong><br />
-                                    <i>Chief Technology Officer</i><br />
-                                    April 20, 2023 - Present
-                                </figcaption>
-                            </figure>
-                        </div>
                     </div>
                 </article>
         </div>
