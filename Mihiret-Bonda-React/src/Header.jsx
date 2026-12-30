@@ -1,32 +1,18 @@
-import React, { useState, useEffect, useRef } from "react";
+import { useState } from "react";
 import "./Header.css";
 import { useTheme } from "./ThemeContext";
 
 const Header = () => {
   const [isMenuActive, setIsMenuActive] = useState(false);
-  const dropdownRef = useRef(null);
-  const {isDarkMode, toggleTheme} = useTheme();
+  const { isDarkMode, toggleTheme } = useTheme();
 
   const toggleMobileMenu = () => {
-    setIsMenuActive(!isMenuActive);
+    setIsMenuActive((prev) => !prev);
   };
 
-  useEffect(() => {
-    const dropdownLinks = dropdownRef.current?.querySelectorAll("a");
-    const handleLinkClick = () => {
-      setIsMenuActive(false);
-    };
-
-    dropdownLinks?.forEach((link) => {
-      link.addEventListener("click", handleLinkClick);
-    });
-
-    return () => {
-      dropdownLinks?.forEach((link) => {
-        link.removeEventListener("click", handleLinkClick);
-      });
-    };
-  }, []);
+  const closeMobileMenu = () => {
+    setIsMenuActive(false);
+  };
 
   return (
     <header>
@@ -34,15 +20,18 @@ const Header = () => {
       <nav>
         <div className="navContainer">
           <a href="#home">Home</a>
-          <a href="#about_us">About Us</a>
-          <a href="#product_service">Products & Services</a>
+          <a href="#about_us">About us</a>
+          <a href="#product_service">Products</a>
           <a href="#contact">Contact</a>
           <a href="#location">Location</a>
-          <button 
-            className="theme-toggle" 
+          <button
+            type="button"
+            className="theme-toggle"
             onClick={toggleTheme}
             title={isDarkMode ? "Switch to light mode" : "Switch to dark mode"}
-            aria-label={isDarkMode ? "Switch to light mode" : "Switch to dark mode"}
+            aria-label={
+              isDarkMode ? "Switch to light mode" : "Switch to dark mode"
+            }
           >
             {isDarkMode ? (
               <span className="sun-icon">☀️</span>
@@ -52,7 +41,8 @@ const Header = () => {
           </button>
         </div>
 
-        <i
+        <button
+          type="button"
           className="hamburg"
           id="hamburg"
           onClick={toggleMobileMenu}
@@ -61,19 +51,24 @@ const Header = () => {
         >
           <span className="bar"></span>
           <span className="bar"></span>
-        </i>
+        </button>
 
         <div
           className={`dropdown ${isMenuActive ? "active" : ""}`}
           id="dropdown"
-          ref={dropdownRef}
+          onClick={(e) => {
+            if (e.target.closest("a")) {
+              closeMobileMenu();
+            }
+          }}
         >
-          <i
+          <button
+            type="button"
             className="cancel"
             id="cancel"
             onClick={toggleMobileMenu}
             aria-label="Close mobile menu"
-          ></i>
+          />
           <a href="#home">Home</a>
           <a href="#about_us">About Us</a>
           <a href="#product_service">Products & Services</a>

@@ -11,7 +11,6 @@ const AboutUs = () => {
           located in Addis Ababa, Ethiopia. The store was established on April
           20, 2023 by Sister Mihiret Dechassa. Since then it has been known for providing quality bonda cloths and shoes to adults, youths and children with highly afforadable prices.
         </p>
-
       </article>
     </section>
   );

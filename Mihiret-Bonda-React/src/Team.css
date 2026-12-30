@@ -2,6 +2,7 @@
     display: flex;
     animation: marquee 10s linear infinite alternate;
     justify-content: center;
+    gap: 2rem;
 }
 
 .teamcontainer:hover {
@@ -9,13 +10,13 @@
 }
 
 .ceopictureteam,
-.csopicture {
+.csopicture, .ctopicture {
     display: flex;
     justify-content: center;
 }
 
 .ceopictureteam img,
-.csopicture img {
+.csopicture img, .ctopicture img {
     max-width: 100%;
     height: auto;
     width: 250px;
@@ -28,7 +29,7 @@
 }
 
 .ceopictureteam img:hover,
-.csopicture img:hover {
+.csopicture img:hover, .ctopicture img:hover {
     transform: rotate(-5deg) scale(1.15);
     box-shadow: var(--shadow);
     filter: grayscale(25%);
